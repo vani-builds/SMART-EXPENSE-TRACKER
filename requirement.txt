@@ -1,2 +1,0 @@
-1. Streamlit
-2. Pandas
